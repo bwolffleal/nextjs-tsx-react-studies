@@ -11,6 +11,7 @@ export const fakeApi = {
         role: "editor", // O TS agora sabe que esse "admin" é válido
         address: null,
         isVerified: 1,
+        skills: ["React", "Next.js", "Tailwind", "Typescript", "Jest"]
       });
     }, 1500));
   },
