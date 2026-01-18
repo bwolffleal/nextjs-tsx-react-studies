@@ -35,7 +35,7 @@ export default function ProfileCard({ className = "", user, stats, ...rest }: Pr
       {/* Header: Flexbox para alinhar Avatar e Texto */}
         <div className="flex items-center gap-4 mb-6">
             <img 
-                src="https://via.placeholder.com/150" 
+                src="/globe.svg"
                 alt="Avatar" 
                 // h-20 w-20 (80px), rounded-full (círculo), object-cover
                 className="h-20 w-20 rounded-full object-cover border border-gray-100" 

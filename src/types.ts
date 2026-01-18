@@ -9,6 +9,7 @@ export interface User {
       city: string;
     } | null;
     isVerified: number;
+    avatar: string;
     skills: string[];
   }
   
